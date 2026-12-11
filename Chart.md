@@ -1,6 +1,6 @@
 # AquaPaw Chart
 
-## Syfte  
+## Chart & veckans lärdomar   
 
 Chart används för att presentera information och data i form av diagram.  
 Det gör det enklare att förstå, jämföra och analysera olika värden.   Det finns olika typer av diagram, till exempel stapeldiagram, linjediagram och cirkeldiagram.  
@@ -33,7 +33,7 @@ const myType = "bar";
 const myValues = [200, 160, 175, 200, 150, 155, 180];
 ```
 
-## chart.js
+## Chart.js
 
 Vi använde oss av chart.js för att skapa stapeldiagrammet. 
 ```javascript
